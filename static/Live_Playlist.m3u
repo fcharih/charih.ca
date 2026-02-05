@@ -1,51 +1,53 @@
 #EXTM3U
-#EXTINF:0 tvg-name="##### 4K ᵁᴴᴰ ³⁸⁴⁰ᴾ #####" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="https://icon-tmdb.com/stalker_portal/misc/logos/320/12884.jpg?ver=86618",##### 4K ᵁᴴᴰ ³⁸⁴⁰ᴾ #####
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/483976.ts
-#EXTINF:0 tvg-name="4K: V SPORT ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?20070",4K: V SPORT ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/483974.ts
-#EXTINF:0 tvg-name="4K: V SPORT+ ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="https://icon-tmdb.com/stalker_portal/misc/logos/320/14021.jpg?85443",4K: V SPORT+ ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1544254.ts
-#EXTINF:0 tvg-name="4K: ELEVEN ᴾᴸ ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="https://icon-tmdb.com/stalker_portal/misc/logos/320/8262.jpg?38736",4K: ELEVEN ᴾᴸ ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1545807.ts
-#EXTINF:0 tvg-name="4K: ELEVEN SPORTS ᴾᴸ ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="https://icon-tmdb.com/stalker_portal/misc/logos/320/8262.jpg?38736",4K: ELEVEN SPORTS ᴾᴸ ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1544301.ts
-#EXTINF:0 tvg-name="4K: ELEVEN SPORTS 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13778.jpg?ver=14319",4K: ELEVEN SPORTS 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/483973.ts
-#EXTINF:0 tvg-name="4K: YES SPORT 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/12426.png?39125",4K: YES SPORT 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/483972.ts
-#EXTINF:0 tvg-name="4K: LA 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/8134.png?63484",4K: LA 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/996545.ts
-#EXTINF:0 tvg-name="4K: LA 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11285.jpg?11557",4K: LA 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/861062.ts
-#EXTINF:0 tvg-name="ES: MOVISTAR  LALIGA 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/120/11527.png?62465",ES: MOVISTAR  LALIGA 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1609844.ts
-#EXTINF:0 tvg-name="4K: CANAL DECASA ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11328.jpg?8308",4K: CANAL DECASA ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/861060.ts
-#EXTINF:0 tvg-name="4K: ODISEA ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11333.jpg?59916",4K: ODISEA ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/861059.ts
-#EXTINF:0 tvg-name="4K: IRIB ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/1317.png?15611",4K: IRIB ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/507546.ts
-#EXTINF:0 tvg-name="4K: BLOOMBERG+ ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11569.jpg?75585",4K: BLOOMBERG+ ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/484449.ts
-#EXTINF:0 tvg-name="4K: HOME ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/12211.jpg?74659",4K: HOME ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/484462.ts
-#EXTINF:0 tvg-name="4K: KINO ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/3791.png?59321",4K: KINO ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/484460.ts
-#EXTINF:0 tvg-name="4K: TRAVEL XP ᶜᵃ ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/10602.png?97726",4K: TRAVEL XP ᶜᵃ ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1544337.ts
-#EXTINF:0 tvg-name="4K: NOW SPORTS ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/3352.jpg?ver=9156",4K: NOW SPORTS ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/484471.ts
-#EXTINF:0 tvg-name="4K: OUR SIBERIA ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/8485.jpg?98880",4K: OUR SIBERIA ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/484458.ts
-#EXTINF:0 tvg-name="4K: QUADRO ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/10936.png?14096",4K: QUADRO ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/484457.ts
-#EXTINF:0 tvg-name="4K: THROUGH THE EYES OF A TOURIST ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/3870.png?25687",4K: THROUGH THE EYES OF A TOURIST ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/484455.ts
-#EXTINF:0 tvg-name="4K: ULTRA CINEMA ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/10535.jpg?68976",4K: ULTRA CINEMA ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/484451.ts
-#EXTINF:0 tvg-name="4K: ULTRA REX ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/10652.png?3186",4K: ULTRA REX ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/484450.ts
-#EXTINF:0 tvg-name="4K: TSN WEST ᶜᵃ ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/7869.jpg?69366",4K: TSN WEST ᶜᵃ ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1544338.ts
-#EXTINF:0 tvg-name="4K: STINGRAY NOW ᶜᵃ ᵁᴴᴰ ³⁸⁴⁰ᴾ" group-title="4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ" tvg-logo="https://icon-tmdb.com/stalker_portal/misc/logos/320/14484.png?80560",4K: STINGRAY NOW ᶜᵃ ᵁᴴᴰ ³⁸⁴⁰ᴾ
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1544336.ts
+#EXTINF:0 tvg-name="CNN" group-title="US News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/234.png?95426",CNN
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498813.ts
+#EXTINF:0 tvg-name="ABC News" group-title="US News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/12623.png?14399",ABC News
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1569501.ts
+#EXTINF:0 tvg-name="ICI RDI" group-title="Canada News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11034.jpg?81827",ICI RDI
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/412867.ts
+#EXTINF:0 tvg-name="Radio-Canada" group-title="Canada News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/8121.jpg?7480",Radio-Canada
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/412827.ts
+#EXTINF:0 tvg-name="MS News Now" group-title="US News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/8223.png?41700",MS News Now
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/414108.ts
+#EXTINF:0 tvg-name="A&E" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/9712.jpg?88579",A&E
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/414191.ts
+#EXTINF:0 tvg-name="Animal Planet" group-title="Other" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/626.png?10765",Animal Planet
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/414186.ts
+#EXTINF:0 tvg-name="BBC World News" group-title="World News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/192.png?ver=81217",BBC World News
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/324915.ts
+#EXTINF:0 tvg-name="BNN" group-title="Canada News" tvg-logo="http://picons.cmshulk.com/picons/logos/bnn.jpg",BNN
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498788.ts
+#EXTINF:0 tvg-name="Canal D" group-title="Other" tvg-logo="http://picons.cmshulk.com/picons/logos/canald.png",Canal D
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498785.ts
+#EXTINF:0 tvg-name="CBC News" group-title="US News" tvg-logo="http://picons.cmshulk.com/picons/logos/cbsnews.png",CBC News
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498780.ts
+#EXTINF:0 tvg-name="CBC Ottawa" group-title="Canada News" tvg-logo="http://picons.cmshulk.com/picons/logos/cbc.png",CBC Ottawa
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498779.ts
+#EXTINF:0 tvg-name="CNBC" group-title="US News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11398.png?78074",CNBC
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498768.ts
+#EXTINF:0 tvg-name="CP24" group-title="Canada News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?3299",CP24
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498766.ts
+#EXTINF:0 tvg-name="Crime & Investigation" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/3959.jpg?32238",Crime & Investigation
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/325824.ts
+#EXTINF:0 tvg-name="CTV Ottawa" group-title="Canada News" tvg-logo="http://picons.cmshulk.com/picons/logos/ctv.png",CTV Ottawa
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/771088.ts
+#EXTINF:0 tvg-name="ABC 20/20" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",ABC 20/20
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537064.ts
+#EXTINF:0 tvg-name="48 Hours" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",48 Hours
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537059.ts
+#EXTINF:0 tvg-name="60 Minutes" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",60 Minutes
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537055.ts
+#EXTINF:0 tvg-name="A&E Crime 360" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",A&E Crime 360
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537051.ts
+#EXTINF:0 tvg-name="Cold Case Files" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",Cold Case Files
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536870.ts
+#EXTINF:0 tvg-name="Crime Cults Killers" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",Crime Cults Killers
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536856.ts
+#EXTINF:0 tvg-name="Crime Scenes" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/14491.png?ver=79983",Crime Scenes
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1548384.ts
+#EXTINF:0 tvg-name="Dateline" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",Dateline
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536846.ts
+#EXTINF:0 tvg-name="Law & Crime Network" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/2338.jpg?1644",Law & Crime Network
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1520128.ts
+#EXTINF:0 tvg-name="American Crimes" group-title="Crime" tvg-logo="https://icon-tmdb.com/stalker_portal/misc/logos/320/14545.PNG?ver=52669",American Crimes
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1568872.ts
