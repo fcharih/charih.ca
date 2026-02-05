@@ -1,53 +1,71 @@
 #EXTM3U
-#EXTINF:0 tvg-name="CNN" group-title="US News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/234.png?95426",CNN
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498813.ts
-#EXTINF:0 tvg-name="ABC News" group-title="US News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/12623.png?14399",ABC News
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1569501.ts
-#EXTINF:0 tvg-name="ICI RDI" group-title="Canada News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11034.jpg?81827",ICI RDI
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/412867.ts
-#EXTINF:0 tvg-name="Radio-Canada" group-title="Canada News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/8121.jpg?7480",Radio-Canada
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/412827.ts
-#EXTINF:0 tvg-name="MS News Now" group-title="US News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/8223.png?41700",MS News Now
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/414108.ts
-#EXTINF:0 tvg-name="A&E" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/9712.jpg?88579",A&E
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/414191.ts
-#EXTINF:0 tvg-name="Animal Planet" group-title="Other" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/626.png?10765",Animal Planet
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/414186.ts
-#EXTINF:0 tvg-name="BBC World News" group-title="World News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/192.png?ver=81217",BBC World News
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/324915.ts
-#EXTINF:0 tvg-name="BNN" group-title="Canada News" tvg-logo="http://picons.cmshulk.com/picons/logos/bnn.jpg",BNN
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498788.ts
-#EXTINF:0 tvg-name="Canal D" group-title="Other" tvg-logo="http://picons.cmshulk.com/picons/logos/canald.png",Canal D
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498785.ts
-#EXTINF:0 tvg-name="CBC News" group-title="US News" tvg-logo="http://picons.cmshulk.com/picons/logos/cbsnews.png",CBC News
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498780.ts
-#EXTINF:0 tvg-name="CBC Ottawa" group-title="Canada News" tvg-logo="http://picons.cmshulk.com/picons/logos/cbc.png",CBC Ottawa
+#EXTINF:0 tvg-name="PRIME: AMERICAN CRIMES ᴿᴬᵂ" group-title="UK| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: AMERICAN CRIMES ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537488.ts
+#EXTINF:0 tvg-name="PRIME: DATELINE 24/7 ᴿᴬᵂ" group-title="UK| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: DATELINE 24/7 ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537473.ts
+#EXTINF:0 tvg-name="PRIME: AMERICAN CRIMES ᴿᴬᵂ" group-title="DE| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: AMERICAN CRIMES ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537277.ts
+#EXTINF:0 tvg-name="PRIME: DATELINE 24/7 ᴿᴬᵂ" group-title="DE| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: DATELINE 24/7 ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537253.ts
+#EXTINF:0 tvg-name="CA: ANIMAL PLANET" group-title="CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://picons.cmshulk.com/picons/logos/animalplanet.png",CA: ANIMAL PLANET
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498794.ts
+#EXTINF:0 tvg-name="CA: BNN" group-title="CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://picons.cmshulk.com/picons/logos/bnn.jpg",CA: BNN
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498787.ts
+#EXTINF:0 tvg-name="CA: CANAL D" group-title="CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://picons.cmshulk.com/picons/logos/canald.png",CA: CANAL D
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498784.ts
+#EXTINF:0 tvg-name="CA: CBC NEWS" group-title="CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://picons.cmshulk.com/picons/logos/cbsnews.png",CA: CBC NEWS
 http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498779.ts
-#EXTINF:0 tvg-name="CNBC" group-title="US News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11398.png?78074",CNBC
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498768.ts
-#EXTINF:0 tvg-name="CP24" group-title="Canada News" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?3299",CP24
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498766.ts
-#EXTINF:0 tvg-name="Crime & Investigation" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/3959.jpg?32238",Crime & Investigation
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/325824.ts
-#EXTINF:0 tvg-name="CTV Ottawa" group-title="Canada News" tvg-logo="http://picons.cmshulk.com/picons/logos/ctv.png",CTV Ottawa
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/771088.ts
-#EXTINF:0 tvg-name="ABC 20/20" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",ABC 20/20
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537064.ts
-#EXTINF:0 tvg-name="48 Hours" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",48 Hours
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537059.ts
-#EXTINF:0 tvg-name="60 Minutes" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",60 Minutes
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537055.ts
-#EXTINF:0 tvg-name="A&E Crime 360" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",A&E Crime 360
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537051.ts
-#EXTINF:0 tvg-name="Cold Case Files" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",Cold Case Files
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536870.ts
-#EXTINF:0 tvg-name="Crime Cults Killers" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",Crime Cults Killers
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536856.ts
-#EXTINF:0 tvg-name="Crime Scenes" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/14491.png?ver=79983",Crime Scenes
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1548384.ts
-#EXTINF:0 tvg-name="Dateline" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",Dateline
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536846.ts
-#EXTINF:0 tvg-name="Law & Crime Network" group-title="Crime" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/2338.jpg?1644",Law & Crime Network
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1520128.ts
-#EXTINF:0 tvg-name="American Crimes" group-title="Crime" tvg-logo="https://icon-tmdb.com/stalker_portal/misc/logos/320/14545.PNG?ver=52669",American Crimes
-http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1568872.ts
+#EXTINF:0 tvg-name="CA: CBC OTTAWA" group-title="CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://picons.cmshulk.com/picons/logos/cbc.png",CA: CBC OTTAWA
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498778.ts
+#EXTINF:0 tvg-name="CA: CNBC" group-title="CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11398.png?78074",CA: CNBC
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498813.ts
+#EXTINF:0 tvg-name="CA: CP24 HD" group-title="CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?3299",CA: CP24 HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498816.ts
+#EXTINF:0 tvg-name="CA: CRIME & INVESTIGATION" group-title="CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://picons.cmshulk.com/picons/logos/ci.png",CA: CRIME & INVESTIGATION
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498763.ts
+#EXTINF:0 tvg-name="CA: CTV OTTAWA" group-title="CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://picons.cmshulk.com/picons/logos/ctv.png",CA: CTV OTTAWA
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498759.ts
+#EXTINF:0 tvg-name="CA FR: ICI RDI HD" group-title="CA| GENERAL FR" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/11034.jpg?81827",CA FR: ICI RDI HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/412895.ts
+#EXTINF:0 tvg-name="CA FR: ICI TELE OTTAWA-GATINEAU HD" group-title="CA| GENERAL FR" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/8121.jpg?7480",CA FR: ICI TELE OTTAWA-GATINEAU HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/412825.ts
+#EXTINF:0 tvg-name="CA EN: CBC NEWS NETWORK HD" group-title="CA| NEWS EN" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?25142",CA EN: CBC NEWS NETWORK HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/498315.ts
+#EXTINF:0 tvg-name="CA EN: CBC NEWS NETWORK HD" group-title="CA| GENERAL EN" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/2331.jpg?43760",CA EN: CBC NEWS NETWORK HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/414118.ts
+#EXTINF:0 tvg-name="CA EN: CBC OTTAWA HD" group-title="CA| GENERAL EN" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/2331.jpg?55365",CA EN: CBC OTTAWA HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/414176.ts
+#EXTINF:0 tvg-name="CA EN: CTV OTTAWA HD" group-title="CA| GENERAL EN" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/929.jpg?31191",CA EN: CTV OTTAWA HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/414185.ts
+#EXTINF:0 tvg-name="PRIME: 48 HOURS ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: 48 HOURS ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537058.ts
+#EXTINF:0 tvg-name="PRIME: 60 MINUTES ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: 60 MINUTES ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537054.ts
+#EXTINF:0 tvg-name="PRIME: A&E CRIME 360 ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: A&E CRIME 360 ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537050.ts
+#EXTINF:0 tvg-name="PRIME: ABC NEWS LIVE ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: ABC NEWS LIVE ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1537034.ts
+#EXTINF:0 tvg-name="PRIME: AMERICAN CRIMES ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: AMERICAN CRIMES ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536991.ts
+#EXTINF:0 tvg-name="PRIME: CBC NEWS ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: CBC NEWS ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536929.ts
+#EXTINF:0 tvg-name="PRIME: COLD CASE FILES ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: COLD CASE FILES ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536869.ts
+#EXTINF:0 tvg-name="PRIME: CRIME CULTS KILLERS BY A&E ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: CRIME CULTS KILLERS BY A&E ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536855.ts
+#EXTINF:0 tvg-name="PRIME: CRIME SCENES ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: CRIME SCENES ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536854.ts
+#EXTINF:0 tvg-name="PRIME: DATELINE 24/7 ᴿᴬᵂ" group-title="US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230",PRIME: DATELINE 24/7 ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1536845.ts
+#EXTINF:0 tvg-name="TUBI: CBC NEWS ᴿᴬᵂ" group-title="US| TUBI ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/14491.png?ver=79983",TUBI: CBC NEWS ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1548398.ts
+#EXTINF:0 tvg-name="US: A&E HD" group-title="US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/1877.jpg?33312",US: A&E HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/325830.ts
+#EXTINF:0 tvg-name="US: BBC WORLD NEWS" group-title="US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/192.png?ver=81217",US: BBC WORLD NEWS
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/325846.ts
+#EXTINF:0 tvg-name="US: CNN HD" group-title="US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/234.png?28443",US: CNN HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/324928.ts
+#EXTINF:0 tvg-name="US: MSNBC HD" group-title="US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/8223.png?68505",US: MSNBC HD
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/324922.ts
+#EXTINF:0 tvg-name="RK: CBC NEWS ᴿᴬᵂ" group-title="US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ" tvg-logo="https://icon-tmdb.com/stalker_portal/misc/logos/320/14331.png?ver=69659",RK: CBC NEWS ᴿᴬᵂ
+http://cf.tvnexus.live:80/live/fedeb82634/acdbrpqu41/1476522.ts
