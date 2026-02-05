@@ -134,7 +134,7 @@ job:
   roles: '- Design, implementation, deployment, and continuous development of DarwinAI,
     NuvoBio''s AI-based peptide therapeutic discovery platform
 
-    - Execution of a research program and dissemination of results in peer-reviewed
+    - Execution of a research program and dissemination of results in patents, peer-reviewed
     journals and conferences
 
     - Fulfillment of peptide binder design contracts for academic and industrial clients
@@ -144,7 +144,7 @@ job:
 
     - Scientific popularization and communication'
   start_date: 2023-09-05 00:00:00
-  title: Research scientist & co-founder
+  title: Director of AI research & co-founder
 - employer: The Ottawa Hospital Rehabilitation Centre
   end_date: 2019-03-30 00:00:00
   location: Ottawa, ON
@@ -606,6 +606,15 @@ posterList:
   location: Ottawa, ON
   title: Systematic Street View Sampling for Accurate Urban Population Estimation
 presentationList:
+- date: 2026-01-16 00:00:00
+  event: BMG6696/BMG9901
+  location: Ottawa, ON
+  title: 'Drug discovery in the era of AI:  Where are we, and where do we go from
+    here?'
+- date: 2025-11-14 00:00:00
+  event: BMG5112/BIOM5101
+  location: Ottawa, ON
+  title: 'Introduction to molecular biology: fundamentals and standard practice'
 - date: 2019-10-16 00:00:00
   event: Lecture Series (IEEE EMBS Carleton)
   file: !!python/object:contentful.asset.Asset
