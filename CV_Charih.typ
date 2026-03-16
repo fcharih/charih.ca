@@ -217,7 +217,9 @@
 
 #let print-other(publications, first: false) = {
   let other-entries = publications.filter(p => not ("Journal", "Conference").contains(p.publication_type))
-  if first [
+  if other-entries.len() == 0 [
+	[]
+  ] else if first [
     \[O#(other-entries.len())\] #format-other(other-entries.at(0))
   ] else [
     #for (i, entry) in other-entries.enumerate().slice(1) {
@@ -380,6 +382,33 @@
   ]
 }
 
+#let format-academic-service(entry) = {
+  table(
+    stroke: none,
+    columns: (1fr, auto),
+    //inset: 10pt,
+    row-gutter: 1em,
+    align: (left, right),
+    [
+      #text(weight: "bold")[#entry.role] \
+      #entry.organization
+    ],
+    [
+      #to-month-year(entry.start_date) #if "end_date" in entry [ \- #to-month-year(entry.end_date)]
+    ],
+  )
+}
+
+#let print-academic-service(contents, first: false) = {
+  if first [
+    #format-academic-service(contents.at(0))
+  ] else [
+    #for (i, entry) in contents.enumerate().slice(1) {
+      format-academic-service(entry)
+    }
+  ]
+}
+
 //Carleton University Biomedical Informatics Collaboratory (cuBIC)\
 //Institute of Biochemistry, Carleton University \
 NuvoBio \
@@ -507,6 +536,17 @@ Ottawa, ON (K1S 5B6) \
 ]
 
 #print-mentees(mentoring)
+
+#let academicService = sort-by-datekey(cv.academicServiceList, "start_date")
+#box(width: 100%)[
+  == Academic service
+
+    #print-academic-service(academicService, first: true)
+
+]
+#print-academic-service(academicService)
+
+
 
 #box(width: 100%)[
   == Peer reviews

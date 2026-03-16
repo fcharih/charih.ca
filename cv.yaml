@@ -1,3 +1,8 @@
+academicServiceList:
+- end_date: 2026-03-20 00:00:00
+  organization: Canadian Institutes of Health Research
+  role: Reviewer (Strategic Master's Awards)
+  start_date: 2026-02-01 00:00:00
 awardList:
 - comment: Nominated by my Ph.D. examination committee for the University Medal awarded
     to graduate students for outstanding academic achievement
@@ -54,10 +59,6 @@ awardList:
 - date: 2017-05-01 00:00:00-04:00
   source: Carleton University
   title: M.A.Sc. entrance scholarship
-  value: 2,000 CAD
-- date: 2011-09-01 00:00:00-04:00
-  source: University of Ottawa
-  title: B.Sc. Entrance Scholarship
   value: 2,000 CAD
 communityActivities:
 - end_date: 2024-04-30 00:00:00
@@ -248,6 +249,16 @@ mentoringList:
   start_date: 2020-05-01 00:00:00
   student_name: Abhinav Yalamanchili
 peerReviewList:
+- publication_type: Journal
+  title: Diverse Feature Representations for Machine Learning-based Prediction of
+    Protein Methyltransferases
+  venue: Scientific Reports
+  year: 2026
+- publication_type: Journal
+  title: 'PROMEOS: PROtein-protein interaction prediction using a Mixture of Experts
+    and multimodal learning by integrating Ontology and Sequences'
+  venue: Computational and Structural Biotechnology Journal
+  year: 2026
 - publication_type: Conference
   title: 'PIPA: An agent for protein interaction identification and perturbation analysis'
   venue: International Conference on Learning Representations (ICLR)
@@ -991,6 +1002,41 @@ presentationList:
   location: Ottawa, ON
   title: X-ray crystallography and computational biochemistry (guest lecture)
 publicationList:
+- authors:
+  - F. Charih
+  - M. Boulter
+  - K. K. Biggar
+  - J. R. Green
+  comment: Submitted to Scientific Reports
+  doi: 10.1101/2025.08.27.672583v1
+  publication_date: 2025-09-01 00:00:00
+  publication_type: Journal
+  publisher: Scientific Reports
+  status: In press
+  title: Leveraging learned representations and multitask learning for lysine methylation
+    site discovery
+  url: https://www.nature.com/articles/s41598-026-39136-9
+  year: '2026'
+- article_number: '100013'
+  authors:
+  - G. M. Rurak
+  - C. Groulx
+  - A. McFee
+  - A. Aguilar-Valles
+  - F. Charih
+  - J. R. Green
+  - B. Woodside
+  - G. Coppola
+  - N. Salmaso
+  doi: 10.1016/j.ghres.2026.100013
+  publication_date: 2025-10-03 00:00:00
+  publication_type: Journal
+  publisher: Glial Health Research
+  status: Published
+  title: Phenotypic changes in cortical astrocytes translatome across the estrous
+    cycle
+  url: https://www.sciencedirect.com/science/article/pii/S2950407426000019
+  year: '2026'
 - article_number: '340'
   authors:
   - N. Ridgeway
@@ -1010,21 +1056,6 @@ publicationList:
     or removing protein post-translational modifications
   url: https://www.nature.com/articles/s42004-025-01717-6
   volume: '8'
-  year: '2025'
-- authors:
-  - F. Charih
-  - M. Boulter
-  - K. K. Biggar
-  - J. R. Green
-  comment: Submitted to Scientific Reports
-  doi: 10.1101/2025.08.27.672583v1
-  publication_date: 2025-09-01 00:00:00
-  publication_type: Preprint
-  publisher: bioRxiv
-  status: Submitted
-  title: Leveraging learned representations and multitask learning for lysine methylation
-    site discovery
-  url: https://www.biorxiv.org/content/10.1101/2025.08.27.672583v2
   year: '2025'
 - authors:
   - F. Charih
@@ -1104,22 +1135,6 @@ publicationList:
   url: https://ieeexplore.ieee.org/document/9925220?source=authoralert
   volume: '10'
   year: '2022'
-- authors:
-  - G. M. Rurak
-  - C. Groulx
-  - A. McFee
-  - A. Aguilar-Valles
-  - F. Charih
-  - J. R. Green
-  - B. Woodside
-  - G. Coppola
-  - N. Salmaso
-  publication_date: 2025-10-03 00:00:00
-  publication_type: Journal
-  publisher: Glial Health Research
-  status: Submitted
-  title: Translatome plasticity of neocortical astroglia throughout the estrous cycle
-  year: '2025'
 - authors:
   - F. Charih
   - J. R. Green

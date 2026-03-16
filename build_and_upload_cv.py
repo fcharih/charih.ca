@@ -57,6 +57,9 @@ data = {
     "mentoringList": [
         entry.fields() for entry in entries if entry.content_type.id == "mentoring"
     ],
+    "academicServiceList": [
+        entry.fields() for entry in entries if entry.content_type.id == "academicService"
+    ],
 }
 
 
