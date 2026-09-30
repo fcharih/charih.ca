@@ -4,7 +4,7 @@
 #import "@preview/datify:0.1.4": custom-date-format
 
 //#set text(font: "Roboto", size: 9pt)
-#set text(size: 9pt, font: "Noto Sans")
+#set text(size: 9pt, font: "Arial")
 
 #let count-entries(entries) = {
   let counts = (:)
@@ -85,6 +85,9 @@
 }
 
 #align(center)[#text(weight: "bold", size: 2.5em)[François Charih]]
+#v(-2.5em)
+#align(center)[#text(size: 1.2em)[(pronunciation: _Fran-swa Sha-ree_)]]
+
 
 #show heading.where(level: 3): it => [
   #set align(center)
@@ -218,7 +221,7 @@
 #let print-other(publications, first: false) = {
   let other-entries = publications.filter(p => not ("Journal", "Conference").contains(p.publication_type))
   if other-entries.len() == 0 [
-	[]
+    _None at present_
   ] else if first [
     \[O#(other-entries.len())\] #format-other(other-entries.at(0))
   ] else [
@@ -478,12 +481,11 @@ Ottawa, ON (K1S 5B6) \
 ]
 
 #print-conference-papers(conference-papers, first: false)
-
-
 #let other = sort-by-datekey(
   cv.publicationList.filter(p => p.publication_type == "Preprint"),
   "publication_date",
 )
+#if other.len() > 0 [
 #box(width: 100%)[
   === Other manuscripts (_e.g._ pre-prints, theses, _etc._)
 
@@ -491,6 +493,7 @@ Ottawa, ON (K1S 5B6) \
 ]
 
 #print-other(other, first: false)
+]
 
 #let patents = sort-by-datekey(
   cv.publicationList.filter(p => p.publication_type == "Patent"),

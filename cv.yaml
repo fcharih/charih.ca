@@ -51,15 +51,6 @@ awardList:
   source: NSERC
   title: CREATE-BEST Scholarship
   value: 5,000 CAD
-- comment: Co-authored the proposal for the grant awarded to Prof. James R. Green
-  date: 2017-09-01 00:00:00-04:00
-  source: NSERC/OCE
-  title: Engage/VIP-I Grant
-  value: 50,000 CAD
-- date: 2017-05-01 00:00:00-04:00
-  source: Carleton University
-  title: M.A.Sc. entrance scholarship
-  value: 2,000 CAD
 communityActivities:
 - end_date: 2024-04-30 00:00:00
   organization: Carleton University Biology Graduate Student Association
@@ -617,6 +608,95 @@ posterList:
   location: Ottawa, ON
   title: Systematic Street View Sampling for Accurate Urban Population Estimation
 presentationList:
+- date: 2026-03-20 00:00:00
+  event: CEEHRC 11th Annual Canadian Conference on Epigenetics
+  file: !!python/object:contentful.asset.Asset
+    _depth: 1
+    _fields:
+      en-US:
+        description: ''
+        file:
+          contentType: application/pdf
+          details:
+            size: 3609676
+          fileName: MethylSight2_CEEHRC2026.pdf
+          url: //assets.ctfassets.net/h10co4b8nw83/2z2emYEMFs0aA5c8a45ZJr/f57290ccdafa06dc9d7b3cb829c057dc/MethylSight2_CEEHRC2026.pdf
+        title: CEEHRC 2026 slides
+    _max_depth: 20
+    _metadata:
+      concepts: []
+      tags: []
+    default_locale: en-US
+    raw:
+      fields:
+        description: ''
+        file:
+          contentType: application/pdf
+          details:
+            size: 3609676
+          fileName: MethylSight2_CEEHRC2026.pdf
+          url: //assets.ctfassets.net/h10co4b8nw83/2z2emYEMFs0aA5c8a45ZJr/f57290ccdafa06dc9d7b3cb829c057dc/MethylSight2_CEEHRC2026.pdf
+        title: CEEHRC 2026 slides
+      metadata:
+        concepts: []
+        tags: []
+      sys:
+        createdAt: '2026-03-20T18:48:28.957Z'
+        environment:
+          sys:
+            id: master
+            linkType: Environment
+            type: Link
+        id: 2z2emYEMFs0aA5c8a45ZJr
+        locale: en-US
+        publishedVersion: 4
+        revision: 1
+        space:
+          sys:
+            id: h10co4b8nw83
+            linkType: Space
+            type: Link
+        type: Asset
+        updatedAt: '2026-03-20T18:48:28.957Z'
+    sys:
+      created_at: 2026-03-20 18:48:28.957000+00:00
+      environment: !!python/object:contentful.resource.Link
+        _depth: 0
+        _max_depth: 20
+        _metadata: {}
+        default_locale: en-US
+        raw:
+          sys:
+            id: master
+            linkType: Environment
+            type: Link
+        sys:
+          id: master
+          link_type: Environment
+          type: Link
+      id: 2z2emYEMFs0aA5c8a45ZJr
+      locale: en-US
+      published_version: 4
+      revision: 1
+      space: !!python/object:contentful.resource.Link
+        _depth: 0
+        _max_depth: 20
+        _metadata: {}
+        default_locale: en-US
+        raw:
+          sys:
+            id: h10co4b8nw83
+            linkType: Space
+            type: Link
+        sys:
+          id: h10co4b8nw83
+          link_type: Space
+          type: Link
+      type: Asset
+      updated_at: 2026-03-20 18:48:28.957000+00:00
+  location: Online
+  title: 'MethylSight 2.0: Leveraging protein language models and multitask learning
+    to uncover the human lysine methylome'
 - date: 2026-01-16 00:00:00
   event: BMG6696/BMG9901
   location: Ottawa, ON
@@ -1421,8 +1501,8 @@ softwareList:
 - description: A database of translatomic data from astroglia (in collaboration with
     the Salmaso lab).
   name: StarDB database
-  url: https://stardb.cu-bic.ca
+  url: https://stardb.openbioinfo.ca
 - description: A web server that makes the MethylSight lysine methylation predictor
     available to biologists.
   name: MethylSight 2.0 web server
-  url: http://methylsight2.cu-bic.ca
+  url: http://methylsight2.openbioinfo.ca

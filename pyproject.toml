@@ -1,0 +1,22 @@
+[project]
+name = "charih-ca"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Francois Charih", email = "francois@charih.ca" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "contentful>=2.5.0",
+    "contentful-management>=2.16.0",
+    "python-dotenv>=1.2.3",
+    "pyyaml>=6.0.3",
+]
+
+[project.scripts]
+charih-ca = "charih_ca:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
