@@ -33,24 +33,6 @@ awardList:
   source: Dean of the FGPA (Carleton)
   title: Douglas Millar Scholarship
   value: 3,200 CAD
-- comment: Declined in favour of NSERC PGS-D award
-  date: 2019-05-01 00:00:00-04:00
-  source: Carleton University/Government of Ontario
-  title: Ontario Graduate Scholarship
-  value: 15,000 CAD
-- comment: Awarded for outstanding academic achievement at the graduate level (1 medal/faculty
-    awarded)
-  date: 2019-08-01 00:00:00-04:00
-  source: Carleton University
-  title: Carleton University Senate Medal
-- date: 2019-01-01 00:00:00-04:00
-  source: Carleton University
-  title: Ph.D entrance scholarship
-  value: 2,000 CAD
-- date: 2017-09-01 00:00:00-04:00
-  source: NSERC
-  title: CREATE-BEST Scholarship
-  value: 5,000 CAD
 communityActivities:
 - end_date: 2024-04-30 00:00:00
   organization: Carleton University Biology Graduate Student Association
@@ -203,6 +185,12 @@ job:
   start_date: 2020-05-05 00:00:00
   title: Lead researcher (contractual position)
 mentoringList:
+- degree: B.A.Sc.
+  end_date: 2026-08-31 00:00:00
+  location: Ottawa
+  project: Protein language models for prediction of peptide ADME characteristics
+  start_date: 2026-05-01 00:00:00
+  student_name: Tarek Ibrahim
 - degree: B.Sc.
   end_date: 2024-04-30 00:00:00
   location: Carleton University
@@ -240,6 +228,10 @@ mentoringList:
   start_date: 2020-05-01 00:00:00
   student_name: Abhinav Yalamanchili
 peerReviewList:
+- publication_type: Journal
+  title: Feature selection and dimensionality reduction in multiomics
+  venue: Genome
+  year: 2026
 - publication_type: Journal
   title: Diverse Feature Representations for Machine Learning-based Prediction of
     Protein Methyltransferases
@@ -608,6 +600,14 @@ posterList:
   location: Ottawa, ON
   title: Systematic Street View Sampling for Accurate Urban Population Estimation
 presentationList:
+- date: 2026-10-07 00:00:00
+  event: ECOR1055
+  location: Ottawa, ON
+  title: Machine learning in biomedical informatics and bioinformatics (guest lecture)
+- date: 2025-10-02 00:00:00
+  event: ECOR1055
+  location: Ottawa, ON
+  title: Machine learning in biomedical informatics and bioinformatics (guest lecture)
 - date: 2026-03-20 00:00:00
   event: CEEHRC 11th Annual Canadian Conference on Epigenetics
   file: !!python/object:contentful.asset.Asset

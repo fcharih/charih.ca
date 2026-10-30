@@ -36,8 +36,8 @@
   </div>
   <div>
     {@html $locale === "en"
-      ? "Co-founder and research scientist @ "
-      : "Co-fondateur et chercheur @ "}
+      ? "Co-founder and Director of Platform Development @ "
+      : "Co-fondateur et directeur du développement @ "}
     <a href="https://nuvobio.com"
       ><span class="orange">Nuvo</span><span class="green">B</span><span
         class="orange">i</span
@@ -86,14 +86,14 @@
     <div class="news-date">
       {$locale === "en"
         ? new Intl.DateTimeFormat("en-US", { month: "long" }).format(
-            new Date(newsPiece.date)
+            new Date(newsPiece.date),
           ) +
           " " +
           new Date(newsPiece.date).getFullYear()
         : titleCase(
             new Intl.DateTimeFormat("fr-CA", { month: "long" }).format(
-              new Date(newsPiece.date)
-            )
+              new Date(newsPiece.date),
+            ),
           ) +
           " " +
           new Date(newsPiece.date).getFullYear()}

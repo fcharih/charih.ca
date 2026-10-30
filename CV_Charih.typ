@@ -4,7 +4,8 @@
 #import "@preview/datify:0.1.4": custom-date-format
 
 //#set text(font: "Roboto", size: 9pt)
-#set text(size: 9pt, font: "Arial")
+//#set text(size: 9pt, font: "Iosevka Slab")
+#set text(size: 9pt)
 
 #let count-entries(entries) = {
   let counts = (:)
@@ -486,13 +487,13 @@ Ottawa, ON (K1S 5B6) \
   "publication_date",
 )
 #if other.len() > 0 [
-#box(width: 100%)[
-  === Other manuscripts (_e.g._ pre-prints, theses, _etc._)
+  #box(width: 100%)[
+    === Other manuscripts (_e.g._ pre-prints, theses, _etc._)
 
-  #print-other(other, first: true)
-]
+    #print-other(other, first: true)
+  ]
 
-#print-other(other, first: false)
+  #print-other(other, first: false)
 ]
 
 #let patents = sort-by-datekey(
@@ -544,7 +545,7 @@ Ottawa, ON (K1S 5B6) \
 #box(width: 100%)[
   == Academic service
 
-    #print-academic-service(academicService, first: true)
+  #print-academic-service(academicService, first: true)
 
 ]
 #print-academic-service(academicService)
