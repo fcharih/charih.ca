@@ -38,26 +38,22 @@
     {@html $locale === "en"
       ? "Co-founder and Director of Platform Development @ "
       : "Co-fondateur et directeur du développement @ "}
-    <a href="https://nuvobio.com"
-      ><span class="orange">Nuvo</span><span class="green">B</span><span
-        class="orange">i</span
-      ><span class="green">o</span></a
-    >
+    <a href="https://nuvobio.com"> NuvoBio </a>
   </div>
   <div id="socials">
     <a href="mailto:francois@charih.ca"><i class="fa-solid fa-envelope"></i></a>
     <div>|</div>
-    <a href="https://bsky.app/profile/charih.ca"
-      ><i class="fa-brands fa-bluesky"></i></a
-    >
+    <a href="https://bsky.app/profile/charih.ca">
+      <i class="fa-brands fa-bluesky"></i>
+    </a>
     <div>|</div>
     <a href="https://app.thestorygraph.com/profile/fcharih">
       <i class="fa-solid fa-book"></i>
     </a>
     <div>|</div>
-    <a href="https://scholar.google.ca/citations?user=6Ist2oUAAAAJ&hl=en"
-      ><i class="fa-brands fa-google-scholar"></i></a
-    >
+    <a href="https://scholar.google.ca/citations?user=6Ist2oUAAAAJ&hl=en">
+      <i class="fa-brands fa-google-scholar"></i>
+    </a>
     <div>|</div>
     <a href="https://orcid.org/0000-0002-7931-8921">
       <i class="fa-brands fa-orcid"></i>
@@ -155,12 +151,12 @@
     padding: 10px;
   }
 
-  .orange {
-    color: #ff661b;
+  .nbgreen {
+    color: #233e30;
   }
 
-  .green {
-    color: #5ebe18;
+  .nbgold {
+    color: #c29038;
   }
 
   #socials i:hover {

@@ -24,22 +24,26 @@
 <footer>
   {#if $locale === "en"}
     <div>
-      Built by yours truly using <a href="https://svelte.dev/">Svelte</a>.
+      Built by yours truly using <a href="https://svelte.dev/">Svelte</a> without
+      AI.
     </div>
     <div>
       Want to discuss opportunities to collaborate or chat over a coffee? Please <a
-        href="mailto:francois@charih.ca">reach out</a
-      >!
+        href="mailto:francois@charih.ca"
+      >
+        reach out
+      </a>!
     </div>
   {:else}
     <div>
-      Page bâtie avec amour et <a href="https://svelte.dev/">Svelte</a>.
+      Page bâtie avec amour et <a href="https://svelte.dev/">Svelte</a>, sans
+      IA.
     </div>
     <div>
       Vous voulez discuter d'une opportunité de collaborer ou parler en sirotant
-      un bon café? N'hésitez-pas à <a href="mailto:francois@charih.ca"
-        >me contacter</a
-      >!
+      un bon café? N'hésitez-pas à <a href="mailto:francois@charih.ca">
+        me contacter
+      </a>!
     </div>
   {/if}
 </footer>
