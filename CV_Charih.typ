@@ -437,12 +437,12 @@ Ottawa, ON (K1S 5B6) \
       Computational biochemistry
     ],
     [
-      Applied machine learning \
+      Personalized medicine \
       Health informatics
     ],
     [
       Clinical decision support \
-      AI in education
+      Applied artificial intelligence
     ],
   )
 ]
