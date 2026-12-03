@@ -5,7 +5,7 @@
 
 //#set text(font: "Roboto", size: 9pt)
 //#set text(size: 9pt, font: "Iosevka Slab")
-#set text(size: 9pt)
+#set text(size: 9pt, font: "Source Serif 4")
 
 #let count-entries(entries) = {
   let counts = (:)
