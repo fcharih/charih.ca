@@ -1,6 +1,5 @@
 <script>
   import * as contentful from "contentful";
-  import { documentToHtmlString } from "@contentful/rich-text-html-renderer";
 
   import { locale } from "./i18n";
   import yaml from "js-yaml";
