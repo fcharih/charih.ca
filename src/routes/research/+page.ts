@@ -1,4 +1,4 @@
-import type { PageLoad } from "./$types";
+import type { PageLoad } from "./$types.js";
 import { loadTextChunks } from "$lib/contentful";
 import { marked } from "marked";
 

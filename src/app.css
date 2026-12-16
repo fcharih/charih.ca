@@ -27,18 +27,31 @@
     src: url("/fonts/LinBiolinum_BoldIt.otf") format("opentype");
 }
 
-body {
-  font-family: "Noto Sans", "Biolinum", 'Times New Roman', sans-serif;
-  font-size: 12px;
+@font-face {
+    font-family: "Biolinum";
+    font-style: normal;
+    src: url("/fonts/LinBiolinum_BoldIt.otf") format("opentype");
 }
 
+
+
+body {
+  font-family: "Source Sans 3", "Biolinum", 'Times New Roman', sans-serif;
+  font-size: 15px;
+  height: 100dvh;
+}
+
+/*
   body > div {
     background-image: url("/wallpaper.jpg");
   }
+    */
 
+/*
 h1, h2, h3 {
     text-align: center;
 }
+    */
 
 a, a:hover {
     color: #0f67a6;

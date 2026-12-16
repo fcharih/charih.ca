@@ -9,10 +9,10 @@
   <title>Charih | {$locale === "en" ? "Research" : "Recherche"}</title>
 </svelte:head>
 
-{#if $locale === "en"}
+{#if data.textChunks["Research"]}
   {@html marked(data.textChunks["Research"].content)}
 {:else}
-  {@html marked(data.textChunks["Research"].contenu)}
+  <p>In construction. Please come back later.</p>
 {/if}
 
 <style>
