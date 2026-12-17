@@ -434,11 +434,11 @@ Ottawa, ON (K1S 5B6) \
     align: (left, left, left),
     [
       Peptide therapeutic design \
-      Computational biochemistry
+      Proteomics
     ],
     [
       Personalized medicine \
-      Health informatics
+      Biomedical informatics
     ],
     [
       Clinical decision support \
