@@ -39,8 +39,7 @@
 <style>
   #profile-picture {
     float: right;
-    margin-right: 20px;
-    width: 150px;
-    height: 150px;
+    margin: 20px;
+    width: 200px;
   }
 </style>
