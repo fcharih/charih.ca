@@ -46,8 +46,7 @@
   <footer>
     {#if $locale === "en"}
       <div>
-        Built by yours truly using <a href="https://svelte.dev/">Svelte</a> without
-        AI.
+        Built by hand with <a href="https://svelte.dev/">Svelte</a>. This website is AI slop free.
       </div>
       <div>
         Want to discuss opportunities to collaborate or chat over a coffee?
